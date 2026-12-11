@@ -1,0 +1,47 @@
+name: agent-developer
+version: 0.0.0
+description: Designs, implements, and verifies code changes and maintains repository documentation.
+targets:
+  - codex
+  - claude
+dependencies:
+  apm:
+    - path: ./.apm/resources/mcp-fetch
+    - git: https://github.com/kiao-lp/mcp-hybridflow.git
+      ref: v2.6.0
+    - path: ./.apm/resources/mcp-markitdown
+    - path: ./.apm/resources/mcp-playwright
+    - alias: archdia
+      git: https://github.com/kiao-lp/skill-archdia.git
+      ref: v1.0.1
+    - alias: beautiful-prose
+      git: https://github.com/kiao-lp/skill-beautiful-prose.git
+      ref: v3.0.0
+    - alias: hybridflow
+      git: https://github.com/kiao-lp/skill-hybridflow.git
+      ref: v1.6.0
+    - alias: kiao-adr
+      git: https://github.com/kiao-lp/skill-kiao-adr.git
+      ref: v1.0.1
+    - alias: markdown-anchors
+      git: https://github.com/kiao-lp/skill-markdown-anchors.git
+      ref: v1.0.1
+    - alias: markdown-metadata
+      git: https://github.com/kiao-lp/skill-markdown-metadata.git
+      ref: v1.0.1
+    - alias: markdown-passage-link
+      git: https://github.com/kiao-lp/skill-markdown-passage-link.git
+      ref: v1.0.2
+    - alias: mindmap
+      git: https://github.com/kiao-lp/skill-mindmap.git
+      ref: v1.0.1
+    - alias: template-lang
+      git: https://github.com/kiao-lp/skill-template-lang.git
+      ref: v1.0.2
+    - path: ./.apm/resources/coder-guidance
+    - git: git@github.com:kiao-lp/mcp-files.git
+      ref: v1.0.1
+    - path: ./.apm/resources/repository-documentation-guidance
+    - alias: kiao-agentic-resources
+      git: https://github.com/kiao-lp/skill-kiao-agentic-resources.git
+      ref: v1.1.0

@@ -1,0 +1,39 @@
+lockfile_version: '1'
+apm_version: 0.35.1
+dependencies: []
+deployments:
+- kind: uri
+  target: mcp
+  value: fetch
+  runtime: claude
+  scope: project
+  owners:
+  - .
+  active_owner: .
+  content_hash: sha256:d0830569f7d3f30a86f9a616bc00808b3b690f569627cad06cda87a63b440024
+- kind: uri
+  target: mcp
+  value: fetch
+  runtime: codex
+  scope: project
+  owners:
+  - .
+  active_owner: .
+  content_hash: sha256:54d822ff01a81533eb3ab24de35f19b67ce15a02d5dac645ef9cae99cafe2431
+mcp_servers:
+- fetch
+mcp_configs:
+  fetch:
+    name: fetch
+    transport: stdio
+    args:
+    - --from
+    - mcp-server-fetch==2026.11.27
+    - mcp-server-fetch
+    registry: false
+    command: uvx
+mcp_target_servers:
+  claude:
+  - fetch
+  codex:
+  - fetch

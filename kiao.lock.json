@@ -1,0 +1,16 @@
+{
+  "resources": [
+    {
+      "name": "mcp-fetch",
+      "commit": "38252486d3a0b3497720c8374abcfd5c237c15be"
+    },
+    {
+      "name": "mcp-markitdown",
+      "commit": "559234ef67d832f590e0bbcb4fecee178e612ad1"
+    },
+    {
+      "name": "mcp-playwright",
+      "commit": "483aba17488555375071704af845b9ad32705f42"
+    }
+  ]
+}

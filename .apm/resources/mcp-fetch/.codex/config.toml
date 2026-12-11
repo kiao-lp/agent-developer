@@ -1,0 +1,5 @@
+[mcp_servers.fetch]
+command = "uvx"
+args = ["--from", "mcp-server-fetch==2026.11.27", "mcp-server-fetch"]
+
+[mcp_servers.fetch.env]
