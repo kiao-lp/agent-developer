@@ -86,9 +86,11 @@ reference, such as a session ID or Pi’s session file path.
 
 `POST /hybridflow-runner/conversations` requires `agentId` and accepts `harness`, `profileId`, `model`,
 `folder`, `title`, `effort`, `permissionMode` and `thinking`. The worker checks the harness
-against the latest publication and the local runtime. An explicit `model` selects a catalogue
-model for this conversation. With the field omitted, the worker uses the publication's model
-or resolves the harness default. `profileId` selects a Pi profile on that worker. `folder` is
+against the latest publication and the local runtime. A publication that supports several
+harnesses requires an explicit choice. The worker uses the only supported harness when the
+request leaves that choice implicit. An explicit `model` selects a catalogue model. An omitted
+model uses the selected harness or profile's configuration. `profileId` selects a Pi profile
+on that worker. `folder` is
 the conversation folder relative to the DCMS root. `""` selects the root. Worker resolves this
 path before each turn to supply the harness's working directory.
 

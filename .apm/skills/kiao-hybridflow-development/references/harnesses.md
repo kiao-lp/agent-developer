@@ -101,8 +101,8 @@ No dollar cost is inferred. Older reports without these breakdowns still carry t
 The first entry is the default harness, also named in `defaultHarness`. Its lists are repeated
 at the top level for older clients.
 
-`defaultModel` and `defaultEffort` are the harness defaults for agent publications that leave
-those fields empty. Codex also publishes each model's supported reasoning levels. Legacy Codex
+`defaultModel` and `defaultEffort` describe the harness choices used when execution settings omit
+them. Codex also publishes each model's supported reasoning levels. Legacy Codex
 requests that omit both fields use the CLI defaults until a model preference is saved.
 
 `harnesses[].permissionModes` lists the choices for the task or conversation's harness.
@@ -134,8 +134,8 @@ enabled, installed Claude Code, Codex and Muse, and enabled Pi for profile setup
 
 ## Harnesses
 
-An agent publication specifies a default harness and can support additional harnesses. A
-conversation captures the selection at creation. `GET /hybridflow-runner/options` reports which
+An agent publication lists the harnesses that can run it. A conversation captures the selected
+harness at creation. `GET /hybridflow-runner/options` reports which
 of `claude`, `codex`, `muse` and `pi` are available on this deployment.
 
 **Offered is decided per request, from three things**, so that installing a CLI takes effect on the
