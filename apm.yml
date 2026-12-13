@@ -1,5 +1,5 @@
 name: agent-developer
-version: 1.1.0
+version: 1.2.0
 description: Designs, implements, and verifies code changes and maintains repository documentation.
 targets:
     - codex
@@ -20,15 +20,15 @@ dependencies:
         - alias: hybridflow
           git: https://github.com/kiao-lp/skill-hybridflow.git
           ref: v1.6.0
-        - alias: kiao-adr
-          git: https://github.com/kiao-lp/skill-kiao-adr.git
-          ref: v1.0.1
+        - alias: code-adjacent-architecture
+          git: https://github.com/kiao-lp/skill-code-adjacent-architecture.git
+          ref: v2.0.0
         - alias: markdown-anchors
           git: https://github.com/kiao-lp/skill-markdown-anchors.git
           ref: v1.0.1
         - alias: markdown-metadata
           git: https://github.com/kiao-lp/skill-markdown-metadata.git
-          ref: v1.0.1
+          ref: v1.0.2
         - alias: markdown-passage-link
           git: https://github.com/kiao-lp/skill-markdown-passage-link.git
           ref: v1.0.2
