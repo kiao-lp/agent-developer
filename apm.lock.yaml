@@ -1,5 +1,8 @@
 lockfile_version: '4'
 apm_version: 0.39.1
+manifest_targets:
+- claude
+- codex
 dependencies:
 - repo_url: _local/coder-guidance
   name: coder-guidance
@@ -1152,6 +1155,24 @@ deployments:
   active_owner: kiao-lp/skill-template-lang
   content_hash: sha256:3544ceb6d9770ba4a72e429a8a73eec3313c482365c4b8c35784f3709e4a0571
 - kind: project-relative
+  target: claude
+  value: .claude/skills/user-facing-problems
+  runtime: null
+  scope: project
+  owners:
+  - .
+  active_owner: .
+  content_hash: null
+- kind: project-relative
+  target: claude
+  value: .claude/skills/user-facing-problems/SKILL.md
+  runtime: null
+  scope: project
+  owners:
+  - .
+  active_owner: .
+  content_hash: sha256:a57f890ef575722ada3e3d87455171d40d1e065f8b81f624e33eb757d1050663
+- kind: project-relative
   target: codex
   value: .agents/skills/archdia
   runtime: null
@@ -1783,6 +1804,24 @@ deployments:
   content_hash: sha256:3544ceb6d9770ba4a72e429a8a73eec3313c482365c4b8c35784f3709e4a0571
 - kind: project-relative
   target: codex
+  value: .agents/skills/user-facing-problems
+  runtime: null
+  scope: project
+  owners:
+  - .
+  active_owner: .
+  content_hash: null
+- kind: project-relative
+  target: codex
+  value: .agents/skills/user-facing-problems/SKILL.md
+  runtime: null
+  scope: project
+  owners:
+  - .
+  active_owner: .
+  content_hash: sha256:a57f890ef575722ada3e3d87455171d40d1e065f8b81f624e33eb757d1050663
+- kind: project-relative
+  target: codex
   value: .codex/agents/agent-developer.toml
   runtime: null
   scope: project
@@ -1949,8 +1988,14 @@ mcp_config_provenance:
   markitdown: mcp-markitdown
   playwright: mcp-playwright
 local_deployed_files:
+- .agents/skills/user-facing-problems
+- .agents/skills/user-facing-problems/SKILL.md
 - .claude/agents/agent-developer.md
+- .claude/skills/user-facing-problems
+- .claude/skills/user-facing-problems/SKILL.md
 - .codex/agents/agent-developer.toml
 local_deployed_file_hashes:
+  .agents/skills/user-facing-problems/SKILL.md: sha256:a57f890ef575722ada3e3d87455171d40d1e065f8b81f624e33eb757d1050663
   .claude/agents/agent-developer.md: sha256:58c3ad2658229fafbe984954753b0e124227b252b87903a74877474abf2c0519
+  .claude/skills/user-facing-problems/SKILL.md: sha256:a57f890ef575722ada3e3d87455171d40d1e065f8b81f624e33eb757d1050663
   .codex/agents/agent-developer.toml: sha256:10e9c853b028a227805ebda779f7f166355e36afc6685548ca4380a5699f0876

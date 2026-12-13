@@ -1,5 +1,5 @@
 name: agent-developer
-version: 1.0.2
+version: 1.1.0
 description: Designs, implements, and verifies code changes and maintains repository documentation.
 targets:
     - codex
