@@ -62,7 +62,6 @@ dist/
 /.agents/skills/template-lang/SKILL.md
 /.agents/skills/template-lang/apm.yml
 /.agents/skills/template-lang/kiao.lock.json
-/.agents/skills/user-facing-problems/SKILL.md
 /.claude/skills/archdia/.gitignore
 /.claude/skills/archdia/SKILL.md
 /.claude/skills/archdia/apm.yml
@@ -122,5 +121,4 @@ dist/
 /.claude/skills/template-lang/SKILL.md
 /.claude/skills/template-lang/apm.yml
 /.claude/skills/template-lang/kiao.lock.json
-/.claude/skills/user-facing-problems/SKILL.md
 # End Kiao APM skill projection paths
