@@ -1,5 +1,5 @@
 name: agent-developer
-version: 1.6.0
+version: 1.7.0
 description: Designs, implements, and verifies code changes and maintains repository documentation.
 targets:
     - codex
@@ -16,7 +16,7 @@ dependencies:
           ref: v1.0.1
         - alias: beautiful-prose
           git: https://github.com/kiao-lp/skill-beautiful-prose.git
-          ref: v3.0.0
+          ref: v4.0.0
         - alias: hybridflow
           git: https://github.com/kiao-lp/skill-hybridflow.git
           ref: v1.9.0
