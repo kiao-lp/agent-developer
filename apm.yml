@@ -1,5 +1,5 @@
 name: agent-developer
-version: 1.7.0
+version: 1.8.0
 description: Designs, implements, and verifies code changes and maintains repository documentation.
 targets:
     - codex
@@ -22,7 +22,10 @@ dependencies:
           ref: v1.9.0
         - alias: code-adjacent-architecture
           git: https://github.com/kiao-lp/skill-code-adjacent-architecture.git
-          ref: v2.0.0
+          ref: v2.2.0
+        - alias: cropt
+          git: git@github.com:kiao-lp/skill-cropt.git
+          ref: v1.0.1
         - alias: markdown-anchors
           git: https://github.com/kiao-lp/skill-markdown-anchors.git
           ref: v1.0.1
