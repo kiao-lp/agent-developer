@@ -19,7 +19,7 @@ dependencies:
           ref: v4.0.0
         - alias: hybridflow
           git: https://github.com/kiao-lp/skill-hybridflow.git
-          ref: v1.9.0
+          ref: v1.10.1
         - alias: code-adjacent-architecture
           git: https://github.com/kiao-lp/skill-code-adjacent-architecture.git
           ref: v2.2.0
@@ -47,4 +47,4 @@ dependencies:
         - path: ./.apm/resources/repository-documentation-guidance
         - alias: kiao-agentic-resources
           git: https://github.com/kiao-lp/skill-kiao-agentic-resources.git
-          ref: v1.1.0
+          ref: v1.2.1
