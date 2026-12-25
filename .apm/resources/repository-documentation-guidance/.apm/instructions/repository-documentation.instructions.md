@@ -1,5 +1,5 @@
 ---
-description: Structure, context efficiency, and maintenance of monorepo documentation.
+description: Classify, place and maintain repository documentation.
 applyTo: "**"
 document:
   status: APPROVED
@@ -8,12 +8,16 @@ document:
 
 # Repository documentation
 
-Optimize agent context efficiency through conciseness, minimal duplication, progressive disclosure, and targeted references. Never sacrifice correctness or discoverability to reduce token usage.
+Classify each passage by **what it describes** before considering its scope.
 
-For each entry, reference specialized files with read triggers for incidental details. Use folder nesting to keep long file lists out of the context.
+- **Architecture** describes what would still hold if the solution changed, such as
+  business rules, the meaning of data, application responsibilities and technology requirements.
+- **Solution design** explains how the chosen solution meets those requirements.
+  Separate integration across deployable units from each unit's implementation.
 
-Synchronize documentation with code, configuration, and workflow changes, updating only the affected sections.
+Split mixed documents along these boundaries and link the parts. Keep one source per
+topic. Centralize shared references and make each unit's local documentation easy to
+find from its root without searching the source tree.
 
-Centralize shared knowledge and keep package-specific documentation local.
-
-Read and apply the “markdown-metadata” skill.
+Update the affected sections and index links with code, configuration and workflow
+changes. Apply `markdown-metadata`.
