@@ -48,8 +48,6 @@ dist/
 /.agents/skills/kiao-agentic-resources/kiao.lock.json
 /.agents/skills/kiao-agentic-resources/references/apm.md
 /.agents/skills/kiao-agentic-resources/references/kiao.md
-/.agents/skills/kiao-agentic-resources/references/resource-model.md
-/.agents/skills/kiao-agentic-resources/references/runtime.md
 /.agents/skills/markdown-anchors/.gitignore
 /.agents/skills/markdown-anchors/SKILL.md
 /.agents/skills/markdown-anchors/apm.yml
@@ -113,8 +111,6 @@ dist/
 /.claude/skills/kiao-agentic-resources/kiao.lock.json
 /.claude/skills/kiao-agentic-resources/references/apm.md
 /.claude/skills/kiao-agentic-resources/references/kiao.md
-/.claude/skills/kiao-agentic-resources/references/resource-model.md
-/.claude/skills/kiao-agentic-resources/references/runtime.md
 /.claude/skills/markdown-anchors/.gitignore
 /.claude/skills/markdown-anchors/SKILL.md
 /.claude/skills/markdown-anchors/apm.yml
